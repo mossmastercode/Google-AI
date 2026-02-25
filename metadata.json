@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Sales Dashboard",
+  "description": "A dashboard to visualize sales data with various charts and filters.",
+  "requestFramePermissions": []
+}
